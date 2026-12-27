@@ -1,0 +1,5 @@
+standard,region,car_roof_min_lux,pit_floor_min_lux,intermediate_min_lux,measurement_height_m,voltage_options,typical_ip_rating,reference_calculator
+EN 81-20:2020,EU/UK,50,50,20,1.0,230V AC,IP65-IP68,https://vadolux.com/calculator/
+DIN EN 81-20,DACH (DE/AT/CH),50,50,20,1.0,230V AC,IP65-IP68,https://vadolux.com/de/calculator/
+NF EN 81-20 / NF C 15-100,France,50,50,20,1.0,230V AC,IP65-IP68,https://vadolux.com/fr/calculator/
+ASME A17.1 / CSA B44,US/Canada,100,100,20,1.0,110-120V AC,IP65-IP68,https://vadolux.com/us/calculator/
